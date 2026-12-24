@@ -2,119 +2,29 @@
 <html lang="pt-BR"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Vitrina</title>
-<link rel="manifest" href="manifest.json"><meta name="theme-color" content="#7650b5"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
+<link rel="manifest" href="manifest.json"><meta name="theme-color" content="#f9f7fb"><link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-192.png">
 <meta name="claude:search" content="Vitrina é um app lilás de gestão de vendas parceladas de Vegetal 15, joias e cama e banho. Permite cadastrar produtos com foto, registrar compradores, ver clientes, acompanhar parcelas e calcular parcelamentos.">
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#f7f5fb;--card:#fff;--ink:#24173d;--mute:#6b6180;--lil:#7650b5;--deep:#4a2d7c;--soft:#ede6f9;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0);color-scheme:light}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#15101f;--card:#211932;--ink:#f3eefc;--mute:#b5a9cc;--lil:#8d66cc;--deep:#3d2868;--soft:#33264d;color-scheme:dark}}
-:root[data-theme=dark]{--bg:#15101f;--card:#211932;--ink:#f3eefc;--mute:#b5a9cc;--lil:#8d66cc;--deep:#3d2868;--soft:#33264d;color-scheme:dark}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 'Plus Jakarta Sans',system-ui,sans-serif}
-main{max-width:520px;margin:auto;padding:20px 16px 110px}
-h1{font-size:1.6rem;margin:0 0 16px;line-height:1.2}h2{font-size:1.05rem;margin:24px 0 12px}small{color:var(--mute);display:block}
-section{display:none}section.on{display:block}
-.hero{background:linear-gradient(135deg,var(--lil),var(--deep));color:#fff;border-radius:24px;padding:20px}.hero b{display:block;font-size:2.1rem;margin:4px 0}
-.box{background:var(--card);border-radius:20px;padding:16px;margin-bottom:12px;box-shadow:0 6px 20px #4a2d7c12}
-input,select,button{font:inherit;color:inherit;min-height:48px;border-radius:14px;border:1px solid var(--soft);background:var(--card);padding:10px 14px;width:100%}
-:focus-visible{outline:3px solid var(--lil);outline-offset:2px}
-label{display:block;font-weight:600;font-size:.85rem;margin-bottom:12px}label>*{margin-top:6px;font-weight:400}
-button{background:var(--lil);border:0;color:#fff;font-weight:600;cursor:pointer}button.s{background:var(--soft);color:var(--ink)}button:disabled{opacity:.45}
-.row{display:flex;gap:8px}.row>*{flex:1;min-width:0}
-summary{min-height:52px;display:flex;align-items:center;justify-content:center;background:var(--lil);color:#fff;border-radius:16px;font-weight:600;cursor:pointer;margin-bottom:12px;list-style:none}
-.cats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.cats button{padding:14px 4px;font-size:.8rem}.cats b{display:block;font-size:1.4rem}
-.chips{display:flex;gap:8px;overflow-x:auto;margin:12px 0;padding:2px}.chips button{width:auto;white-space:nowrap}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.grid .box{margin:0;padding:10px;overflow-wrap:anywhere}
-img,.ph{width:100%;aspect-ratio:1;object-fit:cover;border-radius:14px;background:var(--soft);display:grid;place-items:center;font-size:2.4rem;font-weight:800;color:var(--lil)}
-progress{width:100%;height:8px;accent-color:var(--lil)}.full{grid-column:1/-1}button.pessoa{background:var(--card);color:var(--ink);text-align:left;display:block}.parc{display:flex;justify-content:space-between;gap:8px;padding:10px 0;border-top:1px solid var(--soft)}.ok{color:#16865a}.nao{color:#c2410c}.grid button{margin-top:8px}.box>summary{margin:0 0 8px;background:var(--soft);color:var(--ink);padding:6px 12px;text-align:center}
-nav{position:fixed;left:0;right:0;bottom:0;display:flex;gap:4px;background:var(--card);padding:8px 8px calc(8px + env(safe-area-inset-bottom,0px));box-shadow:0 -4px 20px #0001}
-nav button{background:none;color:var(--mute);font-size:.72rem;padding:4px;display:grid;justify-items:center}nav button.on{background:var(--soft);color:var(--ink)}
-svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-#msg{position:fixed;left:16px;right:16px;bottom:calc(90px + env(safe-area-inset-bottom,0px));background:var(--ink);color:var(--bg);padding:12px;border-radius:14px;text-align:center}#msg:empty{display:none}
-input[type=checkbox]{width:22px;min-height:22px;margin:0;accent-color:var(--lil)}.check{display:flex;align-items:center;gap:10px}.check input{margin:0}.est{font-weight:600;margin-top:6px}.zero{color:#c2410c}.grid .row button{padding:6px 2px}
-</style></head><body><main>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Mulish:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilo.css"></head>><body><main>
 <p id="msg" role="status">Carregando…</p>
-<section id="inicio" class="on"><small id="ola"></small><h1>Vitrina</h1>
+<section id="inicio" class="on"><small id="ola"></small><div class="topo"><h1>Vitrina</h1><button type="button" class="cfg" onclick="ir('config')" aria-label="Configurações e sincronização"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h2M10 17h10M16 5v4M8 15v4"/></svg></button></div>
 <div class="hero">A receber<b id="rec"></b><span id="pago"></span></div>
 <h2>Categorias</h2><div class="cats" id="cats"></div>
 <h2>Cobranças em aberto</h2><div id="abertas"></div></section>
+<section id="config"><button type="button" class="s" onclick="ir('inicio')">‹ Voltar ao início</button><h2>Sincronização</h2><p id="st" role="status"></p>
+<form id="fs" class="box" autocomplete="off"><label>Usuário do GitHub<input name="u" required autocapitalize="none" spellcheck="false"></label><label>Repositório privado de dados<input name="r" required autocapitalize="none" spellcheck="false"></label><label>Token<input name="t" type="password" required autocomplete="new-password"></label><button>Salvar e sincronizar</button></form>
+<div class="row"><button type="button" class="s" id="agora">Sincronizar agora</button><button type="button" class="s" id="sair">Desconectar este aparelho</button></div></section>
 <section id="produtos"><h1>Meus produtos</h1>
-<details id="dp"><summary>+ Novo produto</summary><form id="fa" class="box"><label>Nome<input name="nome" required maxlength="40"></label><label>Categoria<select name="cat" required></select></label><label>Preço (R$, opcional)<input name="preco" type="number" step="0.01" min="0" inputmode="decimal"></label><label>Quantidade em estoque<input name="qtd" type="number" min="0" step="1" value="1" required inputmode="numeric"></label><label class="check"><input name="inf" type="checkbox">Estoque infinito</label><label>Foto<input name="foto" type="file" accept="image/*"></label><button>Salvar produto</button></form></details>
+<details id="dp"><summary>+ Novo produto</summary><form id="fa" class="box" novalidate><fieldset><legend>Dados básicos</legend><label>Nome<input name="nome" maxlength="40"><small class="erro" aria-live="polite"></small></label><label>Categoria<select name="cat"></select><small class="erro" aria-live="polite"></small></label><label>Foto (opcional)<input name="foto" type="file" accept="image/*"><small class="erro" aria-live="polite"></small></label></fieldset><fieldset><legend>Valores</legend><label>Preço (R$) (opcional)<input name="preco" inputmode="numeric" data-m="dinheiro" placeholder="0,00"><small class="erro" aria-live="polite"></small></label></fieldset><fieldset><legend>Estoque</legend><label>Quantidade em estoque<input name="qtd" inputmode="numeric" value="1"><small class="erro" aria-live="polite"></small></label><label class="check"><input name="inf" type="checkbox">Estoque infinito</label></fieldset><fieldset><legend>Observações</legend><label>Anotações (opcional)<textarea name="obs" rows="3" maxlength="300"></textarea><small class="erro" aria-live="polite"></small></label></fieldset><div class="rodape"><button class="s" value="outro">Salvar e cadastrar outro</button><button value="um">Salvar item</button></div></form></details>
 <div class="chips" id="chips"></div><div class="grid" id="lista"></div></section>
 <section id="vendas"><h1>Vendas</h1>
-<details id="dv"><summary>+ Nova venda</summary><form id="fv" class="box"><label>Produto<select name="prod" required></select></label><label>Quantidade<input name="qtd" type="number" min="1" step="1" value="1" required inputmode="numeric"></label><label>Nome do comprador<input name="nome" required maxlength="60"></label><label>Telefone (opcional)<input name="tel" type="tel" maxlength="20"></label><label>Valor total (R$)<input name="valor" type="number" step="0.01" min="0.01" required inputmode="decimal"></label><div class="row"><label>Parcelas<input name="n" type="number" min="1" max="120" value="1" required></label><label>Já pagas<input name="pg" type="number" min="0" value="0" required></label></div><button>Salvar venda</button></form></details>
+<details id="dv"><summary>+ Nova venda</summary><form id="fv" class="box" novalidate><fieldset><legend>Dados básicos</legend><label>Produto<select name="prod"></select><small class="erro" aria-live="polite"></small></label><label>Quantidade<input name="qtd" inputmode="numeric" value="1"><small class="erro" aria-live="polite"></small></label><label>Nome do comprador<input name="nome" maxlength="60" autocomplete="off"><small class="erro" aria-live="polite"></small></label><label>Telefone (opcional)<input name="tel" type="tel" data-m="tel" placeholder="(00) 00000-0000"><small class="erro" aria-live="polite"></small></label></fieldset><fieldset><legend>Valores</legend><label>Valor total (R$)<input name="valor" inputmode="numeric" data-m="dinheiro" placeholder="0,00"><small class="erro" aria-live="polite"></small></label><label>Parcelas<input name="n" inputmode="numeric" value="1"><small class="erro" aria-live="polite"></small></label><label>Parcelas já pagas<input name="pg" inputmode="numeric" value="0"><small class="erro" aria-live="polite"></small></label></fieldset><fieldset><legend>Observações</legend><label>Anotações (opcional)<textarea name="obs" rows="3" maxlength="300"></textarea><small class="erro" aria-live="polite"></small></label></fieldset><div class="rodape"><button class="s" value="outro">Salvar e cadastrar outro</button><button value="um">Salvar venda</button></div></form></details>
 <input id="busca" type="search" placeholder="Buscar comprador ou produto" aria-label="Buscar venda"><div id="lv" style="margin-top:12px"></div></section>
 <section id="clientes"><h1>Clientes</h1><div id="lc"></div></section>
 <section id="cliente"><button class="s" type="button" onclick="ir('clientes')">‹ Voltar aos clientes</button><div id="det" style="margin-top:16px"></div></section>
-<section id="calcular"><h1>Calcular parcelas</h1><form id="fc" class="box"><label>Valor (R$)<input name="v" type="number" step="0.01" min="0" inputmode="decimal"></label><label>Entrada (R$)<input name="e" type="number" step="0.01" min="0" inputmode="decimal"></label><div class="row"><label>Parcelas<input name="n" type="number" min="1" max="120" value="3"></label><label>Juros ao mês (%)<input name="j" type="number" step="0.01" min="0" value="0"></label></div></form><div id="res" class="hero"></div></section>
+<section id="calcular"><h1>Calcular parcelas</h1><form id="fc" class="box"><label>Valor (R$)<input name="v" inputmode="numeric" data-m="dinheiro" placeholder="0,00"></label><label>Entrada (R$)<input name="e" inputmode="numeric" data-m="dinheiro" placeholder="0,00"></label><div class="row"><label>Parcelas<input name="n" type="number" min="1" max="120" value="3"></label><label>Juros ao mês (%)<input name="j" type="number" step="0.01" min="0" value="0"></label></div></form><div id="res" class="hero"></div></section>
 </main><nav id="nav"></nav>
-<script>
-const $=s=>document.querySelector(s),R=c=>(c/100).toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
-const CATS={cos:['Vegetal 15','🌿'],joia:['Joias','💍'],casa:['Cama e banho','🛏️']};
-let itens=[],save,del,pronto=false,filtro='',fila=Promise.resolve(),tm;
-function el(t,txt,c){const e=document.createElement(t);if(txt!=null)e.textContent=txt;if(c)e.className=c;return e}
-function btn(t,fn,c){const b=el('button',t,c);b.type='button';b.onclick=fn;return b}
-function aviso(t){$('#msg').textContent=t;clearTimeout(tm);tm=setTimeout(()=>$('#msg').textContent='',3000)}
-function foto(a){if(a.foto&&a.foto.startsWith('data:image/')){const i=el('img');i.src=a.foto;i.alt=a.nome;return i}return el('div',a.nome[0].toUpperCase(),'ph')}
-function apagar(id){const b=btn('Excluir',()=>{if(b.dataset.ok)return del(id);b.dataset.ok=1;b.textContent='Confirmar?'},'s');return b}
-const vendidos=id=>itens.filter(v=>v.tipo==='venda'&&v.app===id).reduce((t,v)=>t+(v.qtd||1),0);
-const semFim=a=>a.inf||a.est==null,resta=a=>semFim(a)?Infinity:Math.max(0,a.est-vendidos(a.id));
-const comEstoque=(a,n)=>save({...a,inf:false,est:Math.max(0,n)+vendidos(a.id)});
-function estoque(a){const q=resta(a),d=el('div'),r=el('div',null,'row');
-d.append(el('div',semFim(a)?'Estoque infinito ∞':q?'Estoque: '+q:'Esgotado','est'+(q?'':' zero')));
-if(!semFim(a)){const m=btn('−1',()=>comEstoque(a,q-1),'s');m.disabled=!q;m.setAttribute('aria-label','Tirar 1 do estoque');const p=btn('+1',()=>comEstoque(a,q+1),'s');p.setAttribute('aria-label','Somar 1 ao estoque');r.append(m,p)}
-r.append(btn(semFim(a)?'Contar':'∞',()=>semFim(a)?comEstoque(a,1):save({...a,inf:true}),'s'));d.append(r);return d}
-function cartao(v){const p=Math.round(v.valor*v.pg/v.n),d=el('div',null,'box'),pr=el('progress');pr.max=v.n;pr.value=v.pg;
-const r=el('div',null,'row'),menos=btn('Desfazer',()=>save({...v,pg:v.pg-1}),'s'),mais=btn(v.pg<v.n?'Receber parcela':'Quitado',()=>save({...v,pg:v.pg+1}));menos.disabled=!v.pg;mais.disabled=v.pg>=v.n;
-r.append(menos,mais,apagar(v.id));
-d.append(el('strong',v.nome),el('small',(v.qtd||1)+'x '+v.appNome+', '+R(v.valor)),pr,el('p',`${v.pg} de ${v.n} pagas. Faltam ${v.n-v.pg} (${R(v.valor-p)})`),r);return d}
-function vender(a){const b=btn('+ Comprador',()=>comprar(a.id));b.disabled=!resta(a);return b}
-function vazio(t){return el('small',t,'full')}
-function render(){
-const ps=itens.filter(i=>i.tipo==='app'),vs=itens.filter(i=>i.tipo==='venda');
-let pago=0,total=0;vs.forEach(v=>{pago+=Math.round(v.valor*v.pg/v.n);total+=v.valor});
-$('#rec').textContent=R(total-pago);$('#pago').textContent=`Recebido ${R(pago)} de ${R(total)}`;
-$('#cats').replaceChildren(...Object.entries(CATS).map(([k,[n,ic]])=>{const b=btn(null,()=>{filtro=k;ir('produtos');render()},'s');b.append(el('b',ic),n);return b}));
-$('#chips').replaceChildren(...[['','Todos'],...Object.entries(CATS).map(([k,v])=>[k,v[0]])].map(([k,n])=>{const b=btn(n,()=>{filtro=k;render()},filtro===k?'':'s');b.setAttribute('aria-pressed',filtro===k);return b}));
-const fp=ps.filter(a=>!filtro||a.cat===filtro);
-$('#lista').replaceChildren(...(fp.length?fp.map(a=>{const d=el('div',null,'box');d.append(foto(a),el('strong',a.nome),el('small',(CATS[a.cat]||['Sem categoria'])[0]),el('div',a.preco?R(a.preco):''),el('small',vs.filter(v=>v.app===a.id).length+' venda(s)'),estoque(a),vender(a),apagar(a.id));return d}):[vazio('Nenhum produto aqui. Toque em + Novo produto.')]));
-const q=$('#busca').value.toLowerCase(),fv=vs.filter(v=>(v.nome+v.appNome).toLowerCase().includes(q));
-$('#lv').replaceChildren(...(fv.length?fv.map(cartao):[vazio('Nenhuma venda encontrada.')]));
-const cl={};vs.forEach(v=>{const k=v.nome.trim().toLowerCase();(cl[k]=cl[k]||[]).push(v)});
-const soma=(l,f)=>l.reduce((t,v)=>t+f(v),0),pg=v=>Math.round(v.valor*v.pg/v.n),falta=v=>v.valor-pg(v);
-const ord=Object.entries(cl).sort((a,b)=>a[0].localeCompare(b[0]));
-const linha=([k,l])=>{const f=soma(l,falta),b=btn(null,()=>abrir(k),'box pessoa');b.append(el('strong',l[0].nome),el('small',l.length+' compra(s). '+(f?'Falta '+R(f):'Tudo quitado')));return b};
-const dev=ord.filter(([,l])=>soma(l,falta)>0);
-$('#abertas').replaceChildren(...(dev.length?dev.map(linha):[vazio('Nenhuma parcela em aberto.')]));
-$('#lc').replaceChildren(...(ord.length?ord.map(linha):[vazio('Os clientes aparecem aqui quando você registrar uma venda.')]));
-const l=cl[cli],D=$('#det');
-if(!l)D.replaceChildren(vazio('Nenhuma compra deste cliente.'));else{const h=el('div',null,'hero'),tel=l.map(v=>v.tel).filter(Boolean).pop();h.append(el('div',tel?'Telefone: '+tel:'Telefone não informado'),el('b',R(soma(l,falta))),el('div','em aberto'),el('div',`Comprado: ${R(soma(l,v=>v.valor))}. Pago: ${R(soma(l,pg))}`));
-D.replaceChildren(el('h1',l[0].nome),h,el('h2','Produtos e parcelas'),...l.map(v=>{const c=cartao(v);for(let i=1;i<=v.n;i++){const r=el('div',null,'parc');r.append(el('span',`${i}ª parcela: ${R(Math.round(v.valor*i/v.n)-Math.round(v.valor*(i-1)/v.n))}`),el('strong',i<=v.pg?'✓ Paga':'Não paga',i<=v.pg?'ok':'nao'));c.append(r)}return c}))}
-const s=$('#fv').prod,at=s.value;s.replaceChildren(new Option('Escolha',''),...ps.map(a=>{const o=new Option(a.nome+(resta(a)?'':' (esgotado)'),a.id);o.disabled=!resta(a);return o}));s.value=at}
-const novo=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
-function mini(f){return new Promise(ok=>{if(!f)return ok('');const u=URL.createObjectURL(f),i=new Image;i.onload=()=>{const c=document.createElement('canvas'),m=Math.min(i.width,i.height);c.width=c.height=240;c.getContext('2d').drawImage(i,(i.width-m)/2,(i.height-m)/2,m,m,0,0,240,240);URL.revokeObjectURL(u);ok(c.toDataURL('image/jpeg',.7))};i.onerror=()=>ok('');i.src=u})}
-const fa=$('#fa'),fv=$('#fv');
-fa.cat.append(new Option('Escolha',''),...Object.entries(CATS).map(([k,v])=>new Option(v[0],k)));
-fa.onsubmit=async e=>{e.preventDefault();const nome=fa.nome.value.trim();if(!pronto||!nome)return;if(await save({id:novo(),tipo:'app',nome,cat:fa.cat.value,preco:Math.round(fa.preco.value*100),inf:fa.inf.checked,est:+fa.qtd.value||0,foto:await mini(fa.foto.files[0])})){fa.reset();$('#dp').open=false;aviso('Produto salvo')}};
-fa.inf.onchange=()=>fa.qtd.disabled=fa.inf.checked;
-fa.onreset=()=>fa.qtd.disabled=false;
-fv.prod.onchange=fv.qtd.oninput=()=>{const a=itens.find(i=>i.id===fv.prod.value);if(!a)return;const q=resta(a);if(q===Infinity)fv.qtd.removeAttribute('max');else fv.qtd.max=q;if(a.preco)fv.valor.value=(a.preco*(+fv.qtd.value||1)/100).toFixed(2)};
-fv.onsubmit=async e=>{e.preventDefault();const a=itens.find(i=>i.id===fv.prod.value),n=+fv.n.value,qtd=+fv.qtd.value;if(!pronto||!a)return;if(qtd>resta(a))return aviso('Estoque insuficiente');if(await save({id:novo(),tipo:'venda',qtd,app:a.id,appNome:a.nome,nome:fv.nome.value.trim(),tel:fv.tel.value.trim(),valor:Math.round(fv.valor.value*100),n,pg:Math.min(n,+fv.pg.value)})){fv.reset();$('#dv').open=false;aviso('Venda salva')}};
-$('#busca').oninput=()=>render();
-function calc(){const f=$('#fc'),base=Math.max(0,Math.round((f.v.value-f.e.value)*100)),n=Math.max(1,Math.floor(+f.n.value)||1),j=f.j.value/100;
-const p=j>0?Math.round(base*j/(1-Math.pow(1+j,-n))):Math.floor(base/n),tot=j>0?p*n:base,ult=tot-p*(n-1);
-$('#res').replaceChildren(el('div',n+'x de'),el('b',R(p)),el('div','Total parcelado: '+R(tot)),el('div',ult!==p?'Última parcela: '+R(ult):''))}
-$('#fc').oninput=calc;$('#fc').onsubmit=e=>e.preventDefault();calc();
-let cli='';
-function abrir(k){cli=k;render();ir('cliente')}
-function comprar(id){ir('vendas');$('#dv').open=true;fv.prod.value=id;fv.prod.onchange();fv.nome.focus()}
-function ir(t){document.querySelectorAll('section').forEach(s=>s.classList.toggle('on',s.id===t));document.querySelectorAll('nav button').forEach(b=>{b.className=b.dataset.t===t?'on':''});scrollTo(0,0)}
-[['inicio','Início','M3 11l9-8 9 8v10h-6v-6H9v6H3z'],['produtos','Produtos','M4 8h16l-1 13H5zM8 8a4 4 0 018 0'],['clientes','Clientes','M12 12a4 4 0 100-8 4 4 0 000 8zM4 21c0-4 4-6 8-6s8 2 8 6'],['vendas','Vendas','M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6'],['calcular','Calcular','M5 3h14v18H5zM8 7h8M8 12h1M15 12h1M8 16h1M15 16h1']].forEach(([t,n,d])=>{const b=btn(null,()=>ir(t));b.dataset.t=t;b.innerHTML=`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`;b.append(n);$('#nav').append(b)});ir('inicio');
-const h=new Date().getHours();$('#ola').textContent=h<12?'Bom dia':h<18?'Boa tarde':'Boa noite';
-function pode(){if(!pronto){pronto=true;$('#msg').textContent=''}render()}
-const falha=()=>aviso('Não foi possível salvar. Tente de novo.');
-function local(){try{itens=JSON.parse(localStorage.vitrina||'[]')}catch(e){}
-const grava=l=>{try{localStorage.vitrina=JSON.stringify(l);itens=l;render();return true}catch(e){falha();return false}};
-save=async o=>grava([...itens.filter(i=>i.id!==o.id),o]);del=async id=>grava(itens.filter(i=>i.id!==id));pode();aviso('Salvando só neste aparelho')}
-local();
-if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
-</script></body></html>
+<script src="js/dados.js"></script>
+<script src="js/telas.js"></script>
+<script src="js/form.js"></script>
+<script src="js/sync.js"></script></body></html>
